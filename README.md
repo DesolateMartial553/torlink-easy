@@ -18,6 +18,8 @@ If a Mac message says it can't be opened, right-click the file, choose **Open**,
 
 The installer sets up what Torlink needs and puts a **Torlink** icon on your Desktop. Then Torlink opens by itself.
 
+Prefer to do it by hand, or the installer didn't work? Follow the [manual step-by-step guide](MANUAL-INSTALL.md).
+
 ## Step 3: use it
 
 Next time, double-click the **Torlink** icon on your Desktop.
@@ -35,6 +37,7 @@ Downloads go to your normal Downloads folder. Press **o** inside Torlink to chan
 ## If something goes wrong
 
 - **Black window closes straight away:** check your internet is on and double-click the icon again.
+- **Installer didn't work:** use the [manual guide](MANUAL-INSTALL.md).
 - **Installer says it couldn't install Node.js:** a website opens. Click the big green button, install it, then run the installer again.
 - Still stuck? Send a photo of the screen to whoever sent you this.
 
